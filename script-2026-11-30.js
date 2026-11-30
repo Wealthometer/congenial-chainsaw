@@ -1,7 +1,10 @@
-// Daily script generated on Mon Nov 30 05:18:37 UTC 2026
-// Randomly selected snippet #11
+// Daily script generated on Mon Nov 30 06:14:11 UTC 2026
+// Randomly selected snippet #6
 
-// Snippet 11: Regex search
-  const text = 'The quick brown fox';
-  const match = text.match(/\b\w{5}\b/g);
-  console.log('Words of length 5:', match);
+// Snippet 6: Async/await with timeout helper
+  const delay = ms => new Promise(r => setTimeout(r, ms));
+  (async () => {
+    console.log('Waiting...');
+    await delay(300);
+    console.log('Done waiting');
+  })();
