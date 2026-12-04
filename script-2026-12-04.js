@@ -1,10 +1,6 @@
-// Daily script generated on Fri Dec  4 12:09:56 UTC 2026
-// Randomly selected snippet #7
+// Daily script generated on Fri Dec  4 12:58:33 UTC 2026
+// Randomly selected snippet #13
 
-// Snippet 7: Class definition and usage
-  class Person {
-    constructor(name) { this.name = name; }
-    greet() { return ; }
-  }
-  const p = new Person('Alice');
-  console.log(p.greet());
+// Snippet 13: Recursive Fibonacci
+  function fib(n) { return n < 2 ? n : fib(n-1)+fib(n-2); }
+  console.log('fib(6)=', fib(6));
