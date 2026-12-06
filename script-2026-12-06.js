@@ -1,6 +1,7 @@
-// Daily script generated on Sun Dec  6 04:57:44 UTC 2026
-// Randomly selected snippet #12
+// Daily script generated on Sun Dec  6 05:52:03 UTC 2026
+// Randomly selected snippet #11
 
-// Snippet 12: Date formatting
-  const now = new Date();
-  console.log('Today is', now.toISOString().split('T')[0]);
+// Snippet 11: Regex search
+  const text = 'The quick brown fox';
+  const match = text.match(/\b\w{5}\b/g);
+  console.log('Words of length 5:', match);
