@@ -1,6 +1,6 @@
-// Daily script generated on Wed Dec  9 08:41:50 UTC 2026
-// Randomly selected snippet #2
+// Daily script generated on Wed Dec  9 09:42:32 UTC 2026
+// Randomly selected snippet #13
 
-// Snippet 2: A simple number guessing game
-  const targetNumber = Math.floor(Math.random() * 10) + 1;
-  console.log(`Guess a number between 1 and 10. The answer is ${targetNumber}.`);
+// Snippet 13: Recursive Fibonacci
+  function fib(n) { return n < 2 ? n : fib(n-1)+fib(n-2); }
+  console.log('fib(6)=', fib(6));
