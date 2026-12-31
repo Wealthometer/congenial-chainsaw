@@ -1,10 +1,6 @@
-// Daily script generated on Thu Dec 31 04:27:02 UTC 2026
-// Randomly selected snippet #7
+// Daily script generated on Thu Dec 31 05:01:18 UTC 2026
+// Randomly selected snippet #10
 
-// Snippet 7: Class definition and usage
-  class Person {
-    constructor(name) { this.name = name; }
-    greet() { return ; }
-  }
-  const p = new Person('Alice');
-  console.log(p.greet());
+// Snippet 10: Generator example
+  function* gen() { yield 1; yield 2; yield 3; }
+  for (let v of gen()) console.log('gen value', v);
