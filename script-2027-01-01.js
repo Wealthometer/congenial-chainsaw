@@ -1,6 +1,6 @@
-// Daily script generated on Fri Jan  1 04:43:59 UTC 2027
-// Randomly selected snippet #14
+// Daily script generated on Fri Jan  1 05:25:03 UTC 2027
+// Randomly selected snippet #10
 
-// Snippet 14: Object destructuring with defaults
-  const {a=1, b=2} = {a: 10};
-  console.log(a, b);
+// Snippet 10: Generator example
+  function* gen() { yield 1; yield 2; yield 3; }
+  for (let v of gen()) console.log('gen value', v);
